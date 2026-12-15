@@ -1,0 +1,4361 @@
+{
+ "rom_mapping": "hirom",
+ "entry_count": 269,
+ "unresolved_count": 10,
+ "decode_error_count": 1,
+ "entries": [
+  {
+   "bank": "00",
+   "addr": "8000",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "vector:RESET"
+   ],
+   "callers": []
+  },
+  {
+   "bank": "00",
+   "addr": "8007",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "vector:COP_native"
+   ],
+   "callers": []
+  },
+  {
+   "bank": "00",
+   "addr": "800B",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "vector:NMI_native"
+   ],
+   "callers": []
+  },
+  {
+   "bank": "00",
+   "addr": "800F",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "vector:BRK_native",
+    "vector:IRQ_native"
+   ],
+   "callers": []
+  },
+  {
+   "bank": "80",
+   "addr": "811E",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:932F",
+    "80:933D",
+    "80:9347",
+    "82:EE02",
+    "82:EE17",
+    "83:80B9",
+    "83:DA8F",
+    "83:DAB0",
+    "83:DADC",
+    "83:DAF2",
+    "83:DB05",
+    "83:DBCE",
+    "83:DCAD",
+    "83:DCC5",
+    "83:DCDA",
+    "83:DD36",
+    "83:E7CC"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "817D",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:885B",
+    "80:932B",
+    "82:A951",
+    "82:F059"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "81BC",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8368"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8206",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:810F",
+    "80:81A0",
+    "83:DA63"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "82DE",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:80CD"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8387",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8309"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8411",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:833F"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "864E",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8689",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "86A0",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "86B7",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8714",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8749",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "877E",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8792",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "87A6",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "87B5",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "87C9",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "87DD",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8876",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "888C",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "88A2",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "88C8",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "88EE",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8925",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "895C",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8975",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "89AC",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "89D3",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8A22",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8A4D",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8A78",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8AA3",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8ACE",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8B01",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8B38",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8B6F",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8BA6",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8BDD",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8C19",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8C26",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8C6F",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8D25",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8D36"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8D2A",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8D46"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8D33",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8C97",
+    "80:8CC9"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8D4D",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8C79"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "8FFC",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "902B",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "904E",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9072",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "90CE",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "90F4",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "90FA",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9135",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "915F",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9189",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "91B8",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "91CC",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9236",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "926A",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9299",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "92E8",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9317",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9328",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9352",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9361",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9364",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9381",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "93AA",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "93CE",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9400",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "943C",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9443",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "9485",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "94AD",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "80:8482"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "AEB8",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8650"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "AF8F",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:88A3",
+    "80:88C9"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "AFCE",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:91C3",
+    "80:9261",
+    "80:9275",
+    "80:92C4"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B0B7",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:B485"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B0FB",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:B492",
+    "80:B49D"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B125",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8C21",
+    "80:9102"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B189",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8716",
+    "80:874B"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B1DA",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:87FF",
+    "80:B1B1"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B27B",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:9401",
+    "80:943D"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B29F",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:8884"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B345",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:889A",
+    "80:896D"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B43B",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "80:89B7",
+    "80:8A06",
+    "80:8A31",
+    "80:8A5C",
+    "80:8A87",
+    "80:8AB2",
+    "80:8AD9",
+    "80:8B10",
+    "80:8B47",
+    "80:8B7E",
+    "80:8BB5"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B481",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A74D",
+    "82:A7AA"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B489",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A607",
+    "83:829D"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B496",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:81C4"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "B501",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:87E3",
+    "80:B18E",
+    "83:CEC4",
+    "83:CED7"
+   ]
+  },
+  {
+   "bank": "80",
+   "addr": "F3B3",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:BBDE"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "803B",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:81C8"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "8043",
+   "widths": [
+    "M0X0",
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80B5",
+    "80:8169",
+    "80:81A8",
+    "82:EE0A",
+    "83:8041",
+    "83:8093",
+    "83:80CB",
+    "83:80FF",
+    "83:DA67"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "8191",
+   "widths": [
+    "M0X0",
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8117",
+    "80:8165",
+    "80:81A4",
+    "82:918C",
+    "82:9205",
+    "82:EE06",
+    "83:808F",
+    "83:80C7",
+    "83:80FB",
+    "83:DA6B",
+    "83:E240"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "81A2",
+   "widths": [
+    "M0X0",
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80B9",
+    "80:816D",
+    "80:81AC",
+    "80:81BF",
+    "82:9178",
+    "82:91E6",
+    "82:ED05",
+    "82:EE13",
+    "83:8049",
+    "83:8097",
+    "83:80CF",
+    "83:8103",
+    "83:DA05",
+    "83:E248"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "81AF",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DA6F"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "81BC",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8036",
+    "82:ED09",
+    "83:DA09"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "81D1",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:B12A",
+    "82:9044",
+    "82:9070",
+    "82:AD1F",
+    "82:ADC5",
+    "82:ADDB",
+    "82:B0B2",
+    "83:D797"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "83A2",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:E016",
+    "83:E02F",
+    "83:E04A"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "83BB",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE25"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "83E7",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:ED7C"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "8CE7",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:83C1",
+    "82:83ED"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "8CF2",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:83BE",
+    "82:83EA"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9020",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:83E2"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9034",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:9023"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9060",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:9030"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "908E",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8032"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "909B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:E244"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "919B",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:9097",
+    "82:909D"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9DE2",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8310",
+    "82:ED9D"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9E1D",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8314"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9E44",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:802E"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9F0F",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:9E57",
+    "82:9E63",
+    "82:9E69"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "9F31",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:802A"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A10A",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:8013",
+    "83:899F",
+    "83:8BAC"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A11B",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE49"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A172",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A124"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A1E9",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE2D"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A220",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A210",
+    "83:D117"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A310",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:833B",
+    "80:8344"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A363",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:931F",
+    "82:A207",
+    "83:D10B"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A3A8",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:9335"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A50D",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A8E9",
+    "82:A905",
+    "82:A92A",
+    "82:A944"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A5DD",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80C5"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A5F0",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE31"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A65D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A5E5"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A8B2",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A718",
+    "82:A738"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A957",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE5D"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "A97B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A5E0"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AA21",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:A9AF",
+    "82:A9FD"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AB25",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AB1E"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AC2E",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80F8",
+    "80:80FF",
+    "80:8149",
+    "80:8150"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "ACCC",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:ACC6"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "ACF1",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AC92"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AD0B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:ACED"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AD8D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AD34",
+    "82:AD7A",
+    "82:ADF0",
+    "82:AE4D",
+    "82:AEA7",
+    "82:AEE3"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "ADA2",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AD07"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AEF1",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AD6A",
+    "82:AD86"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AF26",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AE2C",
+    "82:AE53",
+    "82:AE86",
+    "82:AEAD",
+    "82:AEEA"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AF5F",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:830C"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "AFC7",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AF82",
+    "82:AF8F"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B000",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:AFA2",
+    "82:AFAF"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B038",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8318"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B0A3",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A246",
+    "82:A258",
+    "82:A622",
+    "82:A6B3",
+    "82:A8D5"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B0CF",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A55E"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B0F6",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A282",
+    "82:A28B",
+    "82:A2D9",
+    "82:A2E2",
+    "82:A630",
+    "82:A648",
+    "82:A6D8",
+    "82:A8EC",
+    "82:A92D"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B113",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A6C8"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B132",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A2A2",
+    "82:A2AE",
+    "82:A63E",
+    "82:A90C"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "B14E",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A2F9",
+    "82:A305"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "ED02",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:8045"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "EF1D",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "82:ED10"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "F048",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A705",
+    "82:A72C",
+    "82:A740",
+    "82:A772",
+    "83:C4F1",
+    "83:C506"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "F06A",
+   "widths": [
+    "M0X0",
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:80AB",
+    "83:810B",
+    "83:DAA7"
+   ]
+  },
+  {
+   "bank": "82",
+   "addr": "F076",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:EDD4",
+    "83:DE21"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "0402",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:E13C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8000",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80C9"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "80BF",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:8066"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8259",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:809B"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "827C",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:8145"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "830E",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:8197"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "832F",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:831C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8379",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:8326"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "84BF",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "84D5",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "85C2",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8691",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "87A7",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "881D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "888A",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8917",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "899A",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8ABB",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D416",
+    "83:D4AA"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8BA4",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8D67",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8E15",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8E96",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8F17",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "8FF3",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "90CE",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9144",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "921A",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9299",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "932B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "93A1",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9427",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "950C",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "966A",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9691",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "983D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "98B2",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "995C",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "997F",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "99CD",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9AA0",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9CAF",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9D09",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9E15",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9F30",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9F5D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "9FB1",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:842C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "A0A0",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:9CD8"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "A95B",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D416",
+    "83:D4AA"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "BB85",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80F1"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "BBB4",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80ED"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "BBE4",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80E5"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "BD5D",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:BC16"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "BF27",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:BD53"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C25E",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80E9"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C3E0",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:C35C",
+    "83:C3DA"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C58F",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:BE61",
+    "83:BFFF"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C5FF",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80E1",
+    "80:8142",
+    "80:8190",
+    "80:81E1",
+    "82:EDF0"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C714",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:810B",
+    "80:815C",
+    "80:8194",
+    "82:EDFE"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C78B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:C763"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "C849",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:C775"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CA19",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:C928"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CA55",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8D00",
+    "83:CFE2",
+    "83:D08A"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CAF5",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80D0",
+    "82:EDE8",
+    "82:EDEC",
+    "83:DE61",
+    "83:DE65"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CCFF",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8131"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CD6E",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:81D0"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CDDC",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:EDD8",
+    "83:DE41"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CE8F",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:B280",
+    "83:D807",
+    "83:D81A"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CEA1",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:EDDC",
+    "83:DE45"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "CF1B",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:CEE4"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D0DB",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:CF79"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D12D",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80BD",
+    "83:DE6D"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D15D",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8107",
+    "83:DE71"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D18D",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8171",
+    "80:81B0",
+    "80:81CC"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D1C2",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8158",
+    "80:819C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D1F5",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:CB89",
+    "83:CC23",
+    "83:CCBE",
+    "83:CD54",
+    "83:CDC2"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D276",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:CB84",
+    "83:CC1E",
+    "83:CCB9",
+    "83:CD4F"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D4CD",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D416",
+    "83:D4AA"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D541",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D416",
+    "83:D4AA"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D6EF",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D5CF",
+    "83:D659"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D704",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "table:jmp"
+   ],
+   "callers": [
+    "83:D5CF",
+    "83:D659"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D708",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:D3A7",
+    "83:D42A",
+    "83:D561",
+    "83:D5E2"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D78A",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:B46C",
+    "83:D3F3",
+    "83:D48A",
+    "83:D5AC",
+    "83:D639",
+    "83:D732"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D7B4",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:D40C",
+    "83:D4A0",
+    "83:D549",
+    "83:D744",
+    "83:D76D"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D7CA",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:D5C5",
+    "83:D64F",
+    "83:D6F7",
+    "83:D749",
+    "83:D75C"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D7E7",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:EDE0",
+    "83:DE4D"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D831",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:D827"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D86A",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:EDE4",
+    "83:DE59"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D881",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:834A"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D9E8",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:80C1"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "D9F6",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8050"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DABB",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:D9FD"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DBF6",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:DB61",
+    "83:DB7E",
+    "83:DBCB",
+    "83:DD1D"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DC39",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:DBF7"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DC92",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:DA78"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DD56",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DA5B"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DECD",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DA5F"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DFA0",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:ED8D",
+    "83:DE51"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "DFF8",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "83:DE55"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E050",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:AB1A",
+    "83:DE29"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E0B0",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:9372",
+    "80:939B",
+    "80:93B2",
+    "80:93D6"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E125",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:9376",
+    "80:939F",
+    "80:93C7",
+    "80:93F9"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E146",
+   "widths": [
+    "M1X0",
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8103",
+    "80:8154",
+    "80:8198",
+    "83:DB58",
+    "83:DB75",
+    "83:DBC2",
+    "83:DD14",
+    "83:DE69",
+    "83:DE75"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E157",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8697"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E173",
+   "widths": [
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:86AE"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E21E",
+   "widths": [
+    "M1X0"
+   ],
+   "entry_m": 1,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8113"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E255",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8861",
+    "82:A14D",
+    "82:A162",
+    "82:F05F"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "E7BA",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 1,
+   "via": [
+    "jsr"
+   ],
+   "callers": [
+    "83:E2AC"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "EF97",
+   "widths": [
+    "M0X0"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "82:A726",
+    "83:C4E2"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "F0CA",
+   "widths": [
+    "M0X0",
+    "M0X1"
+   ],
+   "entry_m": 0,
+   "entry_x": 0,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:92E9",
+    "82:A67B",
+    "83:BF53"
+   ]
+  },
+  {
+   "bank": "83",
+   "addr": "F1D0",
+   "widths": [
+    "M1X1"
+   ],
+   "entry_m": 1,
+   "entry_x": 1,
+   "via": [
+    "jsl"
+   ],
+   "callers": [
+    "80:8337"
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "site": "80:8482",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:842C",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D4AA",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D416",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D4AA",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D416",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D659",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D5CF",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D659",
+   "op": "JMP",
+   "kind": "indirect jump"
+  },
+  {
+   "site": "83:D5CF",
+   "op": "JMP",
+   "kind": "indirect jump"
+  }
+ ],
+ "decode_errors": [
+  {
+   "site": "83:0402",
+   "kind": "offset"
+  }
+ ]
+}
