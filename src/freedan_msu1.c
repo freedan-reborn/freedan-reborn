@@ -207,8 +207,11 @@ static void Resync(void)
     g_fading = 0;
     if (g_log)
         fprintf(stderr, "[msu1] state loaded: song %06X -> %s %d\n", ptr, track ? "track" : "none", track);
-    if (track) {
-        g_track = 0;   /* force a restart from the top */
+    if (track && msu1_current_track() == track) {
+        /* The loaded state already restored this track at its saved position. */
+        g_track = track, g_volume = 0xFF, g_fading = 0;
+    } else if (track) {
+        g_track = 0;   /* not restored: start it from the top */
         Play(ram[0x06F2], track);
     } else {
         Stop();
