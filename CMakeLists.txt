@@ -44,6 +44,12 @@ add_executable(FreedanRebornSNESRecomp
     src/gen_stubs.c
 )
 
+if(WIN32)
+    enable_language(RC)
+    configure_file(assets/icon.rc.in "${CMAKE_CURRENT_BINARY_DIR}/freedan_icon.rc" @ONLY)
+    target_sources(FreedanRebornSNESRecomp PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/freedan_icon.rc")
+endif()
+
 # ROM identity. rom_identity.txt is the one place the digests live: the build
 # turns it into snesrecomp_rom_identity.h (SNESRECOMP_ROM_EXPECTED_SHA256 and
 # friends) for src/main.c, and tools/regen.sh, scripts/package_release.sh and
