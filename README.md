@@ -81,7 +81,17 @@ than mis-executing ten frames in.
 | `snesrecomp/` | Framework submodule (owns `lib/recomp-net`, `lib/retcomm-rbengine`) |
 | `tools/` | `regen.sh` — the ROM → C pipeline |
 | `scripts/` | `package_release.sh` — player-facing zip |
+| `assets/art/` | Original launcher artwork and transparent logo |
 | `framework_pins.txt` | Exact framework commits this project was scaffolded against |
+
+## Release packaging
+
+The release workflow packages the setup host and tracked artwork for Windows,
+Linux, and macOS. Windows executables embed the app icon. On macOS, launch
+`Freedan Reborn.app` from the extracted pack; keep it beside the setup
+executable and source tree. On Linux, run `bash scripts/install_desktop.sh`
+from the extracted pack to install a desktop entry for that location; rerun
+it if the pack is moved. The macOS app is unsigned.
 
 ## Porting from here
 

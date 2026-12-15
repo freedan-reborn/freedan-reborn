@@ -58,7 +58,7 @@ ROM_CRC32="$(python3 "$IDENTITY_TOOL" rom_identity.txt --get expected_crc32)"
 # mods/ is the catalog the build stages beside the executable, and the package
 # a netplay host transfers to a guest. Add --runtime-dir <name> for any other
 # directory the game loads exe-relative (translations, ...).
-exec bash "$IMPL" \
+bash "$IMPL" \
   --runtime-dir mods \
   --build-dir "$BUILD_DIR" \
   --artifact "$PLATFORM" \
@@ -69,3 +69,23 @@ exec bash "$IMPL" \
   --rom-sha256 "$ROM_SHA256" \
   --rom-crc32 "$ROM_CRC32" \
   "${EXTRA[@]+"${EXTRA[@]}"}"
+
+if [[ "$PLATFORM" == macos-* ]]; then
+  VERSION="${RELEASE_VERSION:-$(tr -d '[:space:]' < VERSION)}"
+  NAME="freedanreborn-${VERSION}-${PLATFORM}"
+  ZIP="$ROOT/dist/${NAME}.zip"
+  WORK="$(mktemp -d "${TMPDIR:-/tmp}/freedan-package.XXXXXX")"
+  APP="$WORK/$NAME/Freedan Reborn.app/Contents"
+  cleanup() {
+    rm -f "$APP/MacOS/launch" "$APP/Resources/icon.icns" "$APP/Info.plist"
+    rmdir "$APP/MacOS" "$APP/Resources" "$APP" \
+      "$WORK/$NAME/Freedan Reborn.app" "$WORK/$NAME" "$WORK"
+  }
+  mkdir -p "$APP/MacOS" "$APP/Resources"
+  trap cleanup EXIT
+  cp assets/macos-launch.sh "$APP/MacOS/launch"
+  chmod +x "$APP/MacOS/launch"
+  cp assets/icon.icns "$APP/Resources/icon.icns"
+  sed "s/@VERSION@/${VERSION}/g" assets/Info.plist.in > "$APP/Info.plist"
+  (cd "$WORK" && zip -qr "$ZIP" "$NAME/Freedan Reborn.app")
+fi
