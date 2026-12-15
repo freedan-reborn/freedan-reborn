@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Freedan Reborn",
+  "system": "SNES",
+  "type": "recomp",
+  "toolchain": "snesrecomp",
+  "status": "exploring",
+  "project": "FreedanRebornSNESRecomp",
+  "original": {
+    "region": "USA",
+    "sha1": "38de0c84dd2bc3bdfc0a3d7ab0220c79b70887c3"
+  }
+}
