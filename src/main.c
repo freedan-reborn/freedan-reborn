@@ -26,6 +26,7 @@
  */
 
 #include "host_main.h"
+#include "display_aspect.h"
 #include "game_rtl.h"
 #include "snesrecomp_rom_identity.h"  /* generated from rom_identity.txt */
 
@@ -42,6 +43,14 @@
 #define SNES_GAME_VERSION "dev"
 #endif
 
+/* Widescreen: widen the PPU field horizontally to the 16:9 width of the
+ * selected pixel aspect. The game still produces 256 native columns; the
+ * extra columns are rendered from the background layers only. */
+static void IogPrepareFrame(int drawable_w, int drawable_h, int *frame_w, int *frame_h) {
+    (void)drawable_w; (void)drawable_h; (void)frame_h;
+    *frame_w = SnesDisplayAspect_ComputeWideFrameWidth(256);
+}
+
 static const SnesDesktopHostGame kGameHost = {
     .display_name        = "Freedan Reborn",
     .window_title        = "Freedan Reborn",
@@ -54,6 +63,9 @@ static const SnesDesktopHostGame kGameHost = {
     .game_info           = &kGameInfo,
     .num_players         = 1,
     .in_game_launcher    = 1,
+    .native_widescreen   = 1,
+    .prepare_frame       = IogPrepareFrame,
+    .widescreen_supported = 1,
     /* Battery-backed SRAM shows the launcher's SAVES panel. Leave NULL for a
      * title without one. The path is exe-relative. */
     .sram_path           = "saves/save.srm",
