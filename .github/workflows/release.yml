@@ -2,11 +2,11 @@
 # arm64 and macOS Intel, tag the commit, and publish the four zips as a
 # GitHub Release.
 #
-# HUMAN-TRIGGERED ONLY. There is no push, pull_request or schedule trigger and
-# there must never be one: a run is a release decision, made by a person on
-# the Actions page. Releases across the port set are driven from the studio
-# bulk tool, and a per-push run would compete with it for minutes and for the
-# meaning of "did CI pass".
+# TRIGGERS. Every push to main and every v* tag builds all four packs, so a
+# broken build shows up on main rather than at release time. Only a v* tag
+# publishes a GitHub Release (the tag is the release decision). A push to main
+# uploads workflow artifacts only. A manual run (workflow_dispatch) builds and
+# publishes only when publish_release is checked.
 #
 # WHAT A RUN DOES, with the defaults:
 #   1. Picks the next version: the latest v* tag with its patch number bumped
@@ -34,6 +34,9 @@
 name: Release
 
 on:
+  push:
+    branches: [main]
+    tags: ['v*']
   workflow_dispatch:
     inputs:
       publish_release:
@@ -105,8 +108,15 @@ jobs:
           IN_PUBLISH: ${{ inputs.publish_release }}
         run: |
           set -euo pipefail
-          PUBLISH=true
-          [[ "${IN_PUBLISH}" == "false" ]] && PUBLISH=false
+          # Only a v* tag publishes. A manual run publishes when asked. Any
+          # other push (main) builds artifacts and touches no release.
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            PUBLISH=true
+          elif [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" && "${IN_PUBLISH}" == "true" ]]; then
+            PUBLISH=true
+          else
+            PUBLISH=false
+          fi
           FILE_VER="$(tr -d '[:space:]' < VERSION)"
           RAW="$(printf '%s' "${IN_VERSION}" | tr -d '[:space:]')"
           LATEST="$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1 || true)"
@@ -213,6 +223,10 @@ jobs:
       - name: Fetch toolchain pack
         run: |
           set -euo pipefail
+          # Diagnostics: which extractors this runner really has.
+          for t in curl unzip tar python3 cygpath; do
+            printf '%s: %s\n' "$t" "$(command -v "$t" || echo missing)"
+          done
           ARGS=(--artifact "${{ matrix.artifact }}")
           if [[ -n "${{ inputs.toolchain_tag }}" ]]; then
             ARGS+=(--tag "${{ inputs.toolchain_tag }}")
