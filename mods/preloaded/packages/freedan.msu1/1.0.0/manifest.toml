@@ -1,0 +1,33 @@
+format_version = 1
+id = "freedan.msu1"
+version = "1.0.0"
+name = "MSU-1 soundtrack"
+author = "Freedan Reborn; track layout from the GaiaLabs MSU-1 documentation and the Illusion of Gaia MSU-1 community packs"
+description = "Play the music from an MSU-1 pack for Illusion of Gaia (CD-quality 44.1 kHz). Sound effects stay the game's own. Songs the pack lacks play as usual. You supply the pack; it is never included with the game. Off until you choose a pack folder on the Mods page. Known issue: turn it on or off between scenes, not during play. If you change it mid-scene, there is no music until the next scene starts a song."
+license = "PolyForm-Noncommercial-1.0.0"
+resolver = "declarative"
+save_compatibility = "shared"
+
+[[target]]
+game_id = "freedanreborn-usa"
+rom_sha256 = "32adc048fd89228a4310c03df243e83de7d436cdb2460b4cc83ade20d359b2bd"
+
+[[feature]]
+id = "msu1"
+name = "MSU-1 soundtrack"
+description = "Play the music from an MSU-1 pack folder. Off until you choose the folder below."
+group = "Audio"
+default_enabled = false
+
+[[resource]]
+feature = "msu1"
+id = "pack"
+label = "MSU-1 pack folder"
+description = "The folder with the pack's <name>-<N>.pcm tracks."
+format = "directory"
+identity = "snes.msu1.pack"
+required = false
+
+[[plugin]]
+feature = "msu1"
+id = "freedan.msu1"

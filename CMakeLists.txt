@@ -42,6 +42,7 @@ add_executable(FreedanRebornSNESRecomp
     src/host_contract.c
     src/game_rtl.c
     src/gen_stubs.c
+    src/freedan_msu1.c
 )
 
 if(WIN32)

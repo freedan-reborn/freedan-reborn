@@ -123,3 +123,10 @@ This project's own source is under the license in `LICENSE`. The framework
 carries its own terms — see `snesrecomp/LICENSE` and
 `snesrecomp/THIRD_PARTY_ATTRIBUTION.md`. Neither covers the game data, which
 is not distributed here.
+
+## Known issues
+
+- **MSU-1 soundtrack (`freedan.msu1`):** Turn the feature on or off between
+  scenes, not during play. Changing it mid-scene leaves the current scene
+  silent until the next song starts. You supply the pack folder; it is never
+  included with the game.
