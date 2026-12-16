@@ -1,0 +1,23 @@
+[package]
+name = "quiver_downloader"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+description = "Build-tool acquisition for the Quiver Launcher: manifest, verification, expansion and per-package steps."
+
+[lib]
+name = "quiver_downloader"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+sha2 = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+flate2 = "1"
+tar = "0.4"
+lzma-rs = "0.3"
+ureq = "2"
+
+[dev-dependencies]
+tempfile = "3"
